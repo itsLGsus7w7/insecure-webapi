@@ -139,7 +139,7 @@ def Imagen():
 
     if not R:
         db.close()
-    return {"R":-3}
+        return {"R":-3}
 
     id_Usuario = R[0][0]
     with open(f'tmp/{id_Usuario}', "wb") as imagen:
